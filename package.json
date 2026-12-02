@@ -1,0 +1,33 @@
+{
+  "name": "crypto",
+  "version": "1.0.0",
+  "description": "COLD CIPHER — SRCAS Cyber Security Club Cryptography Competition Portal",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "build": "node scripts/build-client.js",
+    "dev:client": "node scripts/build-client.js --watch",
+    "test": "node --test tests/auth.test.js tests/dashboard.test.js tests/admin.test.js"
+  },
+  "keywords": [
+    "cryptography",
+    "ctf",
+    "authentication",
+    "srcas"
+  ],
+  "author": "SRCAS Cyber Security Club",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "cookie-parser": "^1.4.7",
+    "express": "^5.3.0",
+    "helmet": "^8.3.0",
+    "lucide-react": "^1.81.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "esbuild-wasm": "^0.28.2"
+  }
+}
